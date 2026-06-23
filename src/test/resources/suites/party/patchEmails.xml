@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Patch Emails Test">
+
+    <test name="Patch Emails Test">
+        <classes>
+            <class name="com.allianz.persons.patch.contactchannels.emails.PatchEmailsTest"/>
+        </classes>
+    </test>
+
+    <test name="Patch Emails Negative Test">
+        <classes>
+            <class name="com.allianz.persons.patch.contactchannels.emails.PatchEmailsNegativeTest"/>
+        </classes>
+    </test>
+
+</suite>

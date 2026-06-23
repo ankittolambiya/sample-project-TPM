@@ -1,0 +1,111 @@
+{
+  "policyNumber": "DS393978729",
+  "legacyContractNumber": "azpdd-two-ben-63",
+  "productOfferingSign": "SOGESSUR",
+  "contractPurchaseDate": "2022-03-23",
+  "contractInterval": {
+    "startDateTime": "2022-03-25",
+    "endDateTime": "2029-03-25"
+  },
+  "contractDetails": [
+    {
+      "label": "accountBlockFlag",
+      "value": "N_2025-04-08"
+    },
+    {
+      "label": "accountType",
+      "value": "aaaa"
+    }
+  ],
+  "parties": [
+    {
+      "classId": "com.allianz.bios.party.Person",
+      "idExternal": "beneficiary-number-1",
+      "customerNumber": "customer-number-1",
+      "firstName": "John",
+      "name": "Mustermann",
+      "birthDate": "1964-04-01",
+      "nationality": "D",
+      "genderIdentity": "M",
+      "personalTitles": [
+        "79",
+        "80"
+      ],
+      "preferredLanguage": "EUK",
+      "language": "EUK",
+      "partySign": "N",
+      "roles": [
+        {
+          "roleName": "VP"
+        },
+        {
+          "roleName": "VP"
+        }
+      ],
+      "contactChannels": [
+        {
+          "classId": "com.allianz.bios.contact.EmailChannel",
+          "contactChannelType": "E",
+          "email": "j.mustermann@example.com"
+        },
+        {
+          "classId": "com.allianz.bios.contact.EmailChannel",
+          "contactChannelType": "E",
+          "email": "j.mustermann@example.com"
+        },
+        {
+          "classId": "com.allianz.bios.contact.PhoneChannel",
+          "contactChannelType": "T",
+          "phoneNumber": "+498946279758",
+          "phoneChannelType": "T"
+        },
+        {
+          "classId": "com.allianz.bios.contact.PhoneChannel",
+          "contactChannelType": "T",
+          "phoneNumber": "+498946279758",
+          "phoneChannelType": "T"
+        }
+      ],
+      "addresses": [
+        {
+          "countryCode": "DE",
+          "state": "Bayern",
+          "postCode": "81825",
+          "city": "München",
+          "street": "Gartenstadtstraße",
+          "streetNumber": "52"
+        },
+        {
+          "countryCode": "DE",
+          "state": "Bayern",
+          "postCode": "81825",
+          "city": "München",
+          "street": "Gartenstadtstraße",
+          "streetNumber": "52"
+        }
+      ],
+      "paymentData": {
+        "cardNumber": "1234 5678 **** **11",
+        "cardType": "Gold"
+      },
+      "identificationDocuments": [
+        {
+          "type": "R",
+          "issuingCountry": "DE",
+          "number": "C01XYCCG9",
+          "issuingAuthority": "Stadt Köln",
+          "issuingDate": "2017-03-01",
+          "expirationDate": "2028-02-28"
+        }
+      ],
+      "externalReferences": [
+        {
+          "referenceId": "new-ben-number-1",
+          "referenceSystem": "M15",
+          "referenceSystemType": "EXT",
+          "referenceCode": "JERSEY"
+        }
+      ]
+    }
+  ]
+}

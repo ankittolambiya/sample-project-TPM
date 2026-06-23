@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Patch Payment data Test">
+
+    <test name="Patch Payment data Test">
+        <classes>
+            <class name="com.allianz.persons.paymentdata.patch.PatchPaymentDataTest"/>
+        </classes>
+    </test>
+
+    <test name="Patch Payment data Negative Test">
+        <classes>
+            <class name="com.allianz.persons.paymentdata.patch.PatchPaymentDataNegativeTest"/>
+        </classes>
+    </test>
+
+    <test name="Patch Payment data Non-Functional Test">
+        <classes>
+            <class name="com.allianz.persons.paymentdata.patch.PatchPaymentDataNonFunctionalTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "paymentDataId": {
+      "type": "string"
+    },
+    "companyId": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "paymentDataId",
+    "companyId"
+  ],
+  "additionalProperties": false
+}

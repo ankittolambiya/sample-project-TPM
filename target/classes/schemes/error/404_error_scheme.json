@@ -1,0 +1,56 @@
+{
+  "type": "object",
+  "properties": {
+    "fault": {
+      "type": "object",
+      "description": "Details of the fault to be returned in each error response",
+      "properties": {
+        "faultstring": {
+          "description": "Description of the fault",
+          "type": "string"
+        },
+        "faultId": {
+          "description": "Fault reference in the logs",
+          "type": "string",
+          "format": "uuid"
+        },
+        "traceId": {
+          "description": "Trace reference in the logs",
+          "type": "string"
+        },
+        "errors": {
+          "description": "List of client-side errors",
+          "type": "array",
+          "items": {
+            "description": "Details of a client-side error",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "description"
+            ],
+            "properties": {
+              "description": {
+                "description": "Error description according to the API documentation",
+                "type": "string"
+              },
+              "errorCode": {
+                "description": "Error code according to the API documentation",
+                "type": "string"
+              },
+              "invalidParameter": {
+                "description": "Which parameter NOT found",
+                "type": "string"
+              }
+            }
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "fault"
+  ],
+  "$schema": "http://json-schema.org/draft-04/schema#"
+}

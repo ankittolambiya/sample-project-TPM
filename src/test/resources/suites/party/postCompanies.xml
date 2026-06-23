@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Post Companies Test">
+
+    <test name="Post Companies Test">
+        <classes>
+            <class name="com.allianz.companies.post.PostCompaniesTest"/>
+        </classes>
+    </test>
+
+    <test name="Post Companies Negative Test">
+        <classes>
+            <class name="com.allianz.companies.post.PostCompaniesNegativeTest"/>
+        </classes>
+    </test>
+
+    <test name="Post Companies Non-Functional Test">
+        <classes>
+            <class name="com.allianz.companies.post.PostCompaniesNonFunctionalTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,21 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "type": "object",
+  "properties": {
+    "paymentDataId": {
+      "type": "string"
+    },
+    "intPersonId": {
+      "type": "string"
+    },
+    "extPersonId": {
+      "type": ["string", "null"]
+    }
+  },
+  "required": [
+    "paymentDataId",
+    "intPersonId",
+    "extPersonId"
+  ],
+  "additionalProperties": false
+}

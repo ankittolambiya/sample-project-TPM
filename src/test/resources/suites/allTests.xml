@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Travel-Party Mgmt tests">
+
+    <suite-files>
+        <suite-file path="party/getCompanies.xml"/>
+        <suite-file path="party/postCompanies.xml"/>
+        <suite-file path="party/getPersons.xml"/>
+        <suite-file path="party/postPersons.xml"/>
+        <suite-file path="party/patchPersons.xml"/>
+        <suite-file path="party/patchEmails.xml"/>
+        <suite-file path="party/patchPhoneNumbers.xml"/>
+        <suite-file path="party/patchSms.xml"/>
+        <suite-file path="party/patchPost.xml"/>
+        <suite-file path="party/postPersonsPaymentData.xml"/>
+        <suite-file path="party/postCompaniesPaymentData.xml"/>
+        <suite-file path="party/patchPaymentData.xml"/>
+    </suite-files>
+
+    <listeners>
+        <listener class-name="com.allianz.ta.zephyr.listeners.ZephyrReportingListener"/>
+        <listener class-name="com.allianz.utils.listeners.AllureListener"/>
+    </listeners>
+
+</suite>

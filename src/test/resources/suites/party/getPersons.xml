@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Get Persons Test">
+
+    <test name="Get Persons Test">
+        <classes>
+            <class name="com.allianz.persons.get.GetPersonsTest"/>
+        </classes>
+    </test>
+
+    <test name="Get Persons Negative Test">
+        <classes>
+            <class name="com.allianz.persons.get.GetPersonsNegativeTest"/>
+        </classes>
+    </test>
+
+</suite>

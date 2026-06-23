@@ -1,0 +1,14 @@
+{
+  "type": "object",
+  "properties": {
+    "intPersonId": {
+      "type": "string"
+    },
+    "extPersonId": {
+      "type": ["string", "null"]
+    }
+  },
+  "required": ["intPersonId", "extPersonId"],
+  "additionalProperties": false,
+  "$schema": "http://json-schema.org/draft-04/schema#"
+}

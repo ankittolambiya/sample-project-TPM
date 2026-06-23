@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>azpdd-test-automation-vega</artifactId>
+        <groupId>com.allianz.ta.vega</groupId>
+        <version>0.0.1</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>travel-party-mgmt</artifactId>
+
+    <properties>
+        <maven.compiler.source>21</maven.compiler.source>
+        <maven.compiler.target>21</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <abs.version>2.0.0</abs.version>
+        <bios.version>2.0.0</bios.version>
+        <contract-creation.version>2.0.0-BETA</contract-creation.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.allianz.ta.abs</groupId>
+            <artifactId>azpdd-ta-abs</artifactId>
+            <version>${abs.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.allianz.ta.bios</groupId>
+            <artifactId>azpdd-ta-bios</artifactId>
+            <version>${bios.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>com.allianz.ta.contractcreation</groupId>
+            <artifactId>azpdd-ta-contract-creation</artifactId>
+            <version>${contract-creation.version}</version>
+            <scope>compile</scope>
+        </dependency>
+        <dependency>
+            <groupId>net.datafaker</groupId>
+            <artifactId>datafaker</artifactId>
+            <version>1.9.0</version>
+        </dependency>
+    </dependencies>
+
+</project>

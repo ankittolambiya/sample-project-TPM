@@ -1,0 +1,28 @@
+{
+  "type": "array",
+  "items": {
+    "description": "Details of the company found",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "companyId",
+      "companyName",
+      "customerNumber"
+    ],
+    "properties": {
+      "companyId": {
+        "description": "Unique company identifier",
+        "type": "string"
+      },
+      "companyName": {
+        "description": "Name of company",
+        "type": "string"
+      },
+      "customerNumber": {
+        "description": "Unique identifier of the Allianz customer (a company or a person)",
+        "type": "string"
+      }
+    }
+  },
+  "$schema": "http://json-schema.org/draft-04/schema#"
+}

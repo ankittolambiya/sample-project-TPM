@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Patch Persons Test">
+
+    <test name="Patch Persons Test">
+        <classes>
+            <class name="com.allianz.persons.patch.PatchPersonTest"/>
+        </classes>
+    </test>
+
+    <test name="Patch Persons Negative Test">
+        <classes>
+            <class name="com.allianz.persons.patch.PatchPersonNegativeTest"/>
+        </classes>
+    </test>
+
+    <test name="Patch Persons Non-Functional Test">
+        <classes>
+            <class name="com.allianz.persons.patch.PatchPersonNonFunctionalTest"/>
+        </classes>
+    </test>
+
+</suite>
